@@ -67,39 +67,95 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "query": "string",
-  "results_count": 0,
+  "query": "stripe",
+  "results_count": 3,
   "results": [
     {
-      "position": 0,
-      "company_id": "1234567890",
-      "name": "string",
-      "full_name": "string",
-      "url": "https://example.com/...",
-      "website": "string",
-      "domain": "string",
-      "logo": "string",
+      "position": 1,
+      "company_id": "352810353",
+      "name": "Stripe",
+      "full_name": "Stripe",
+      "url": "https://www.zoominfo.com/c/stripe/352810353",
+      "website": "https://www.stripe.com",
+      "domain": "stripe.com",
+      "logo": "https://res.cloudinary.com/zoominfo-com/image/upload/w_120,h_120,c_fit/stripe.com",
       "headquarters": {
-        "city": "string",
-        "state": "string",
-        "country": "string",
-        "full": "string"
+        "city": "South San Francisco",
+        "state": "California",
+        "country": "United States",
+        "full": "South San Francisco, California, United States"
+      }
+    },
+    {
+      "position": 2,
+      "company_id": "114950597",
+      "name": "Stripe-a-Zone",
+      "full_name": "Stripe-a-Zone Inc",
+      "url": "https://www.zoominfo.com/c/stripe-a-zone-inc/114950597",
+      "website": "https://www.stripe-a-zone.com",
+      "domain": "stripe-a-zone.com",
+      "logo": "https://res.cloudinary.com/zoominfo-com/image/upload/w_120,h_120,c_fit/stripe-a-zone.com",
+      "headquarters": {
+        "city": "Grand Prairie",
+        "state": "Texas",
+        "country": "United States",
+        "full": "Grand Prairie, Texas, United States"
+      }
+    },
+    {
+      "position": 3,
+      "company_id": "5000200139",
+      "name": "Stripes Beauty",
+      "full_name": "Stripes Beauty",
+      "url": "https://www.zoominfo.com/c/stripes-beauty/5000200139",
+      "website": "https://www.stripesbeauty.com",
+      "domain": "stripesbeauty.com",
+      "logo": "https://res.cloudinary.com/zoominfo-com/image/upload/w_120,h_120,c_fit/stripesbeauty.com",
+      "headquarters": {
+        "city": "Beverly Hills",
+        "state": "California",
+        "country": "United States",
+        "full": "Beverly Hills, California, United States"
       }
     }
   ],
-  "people_count": 0,
+  "people_count": 3,
   "people": [
     {
-      "position": 0,
-      "person_id": "1234567890",
-      "name": "string",
-      "first_name": "string",
-      "last_name": "string",
-      "job_title": "string",
-      "company_name": "string",
-      "country": "string",
-      "picture": "string",
-      "url": "https://example.com/..."
+      "position": 1,
+      "person_id": "816280103",
+      "name": "Tim Stripe",
+      "first_name": "Tim",
+      "last_name": "Stripe",
+      "job_title": "Co President",
+      "company_name": "Grand Pacific Resorts",
+      "country": "United States",
+      "picture": null,
+      "url": "https://www.zoominfo.com/p/Tim-Stripe/816280103"
+    },
+    {
+      "position": 2,
+      "person_id": "10087423374",
+      "name": "Chris Stripe",
+      "first_name": "Chris",
+      "last_name": "Stripe",
+      "job_title": "Chief Executive Officer",
+      "company_name": "Guthrie County Hospital",
+      "country": "United States",
+      "picture": null,
+      "url": "https://www.zoominfo.com/p/Chris-Stripe/10087423374"
+    },
+    {
+      "position": 3,
+      "person_id": "17435815619",
+      "name": "Diane Stripe",
+      "first_name": "Diane",
+      "last_name": "Stripe",
+      "job_title": "President",
+      "company_name": "Mahwah Museum",
+      "country": "United States",
+      "picture": null,
+      "url": "https://www.zoominfo.com/p/Diane-Stripe/17435815619"
     }
   ],
   "_metadata": {
