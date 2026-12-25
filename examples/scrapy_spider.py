@@ -1,7 +1,7 @@
 """ZoomInfo scraper API: Scrapy spider example.
 
 Runs DataGuru's ZoomInfo APIs and prints the JSON they return:
-  - ZoomInfo Company Search: $0.0012 per successful request ($1.20 per 1,000)
+  - ZoomInfo Company Search: $0.0031 per successful request ($3.10 per 1,000)
 
 Setup:
     pip install -r requirements.txt
