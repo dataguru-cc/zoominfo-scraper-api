@@ -44,7 +44,7 @@ Search ZoomInfo by company name or keyword and get the top matching companies wi
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/zoominfo/companies/search`
 - Price: $0.0031 per successful request ($3.10 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/zoominfo-company-search/
 - Documentation: https://dataguru.cc/documentation/zoominfo-company-search/
 
